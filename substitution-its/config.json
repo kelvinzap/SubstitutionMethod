@@ -1,0 +1,143 @@
+{
+  "app_name": "Substitution Method ITS",
+  "version": "1.0.0",
+  "description": "Intelligent Tutoring System for teaching simultaneous equations using substitution method",
+  
+  "backend": {
+    "server": {
+      "host": "localhost",
+      "port": 5000,
+      "debug": true,
+      "cors_enabled": true
+    },
+    "ontology": {
+      "file": "../../its_substitution.owl",
+      "format": "OWL/XML"
+    },
+    "api": {
+      "endpoints": [
+        "/api/problem",
+        "/api/validate-step",
+        "/api/hint/<step_type>",
+        "/api/tutorial",
+        "/api/progress",
+        "/api/submit-solution"
+      ]
+    }
+  },
+  
+  "frontend": {
+    "server": {
+      "host": "localhost",
+      "port": 3000
+    },
+    "views": [
+      "Home",
+      "Tutorial",
+      "Practice"
+    ],
+    "theme": {
+      "primary_color": "#667eea",
+      "secondary_color": "#764ba2",
+      "success_color": "#48bb78",
+      "error_color": "#f56565"
+    }
+  },
+  
+  "learning_domain": {
+    "topic": "Simultaneous Equations",
+    "method": "Substitution",
+    "difficulty_levels": ["beginner", "intermediate", "advanced"],
+    "target_audience": "High School Students (Ages 14-18)"
+  },
+  
+  "solution_steps": [
+    {
+      "order": 1,
+      "type": "isolation",
+      "description": "Isolate one variable from the simpler equation",
+      "duration_minutes": 3
+    },
+    {
+      "order": 2,
+      "type": "substitution",
+      "description": "Substitute the isolated variable into the other equation",
+      "duration_minutes": 3
+    },
+    {
+      "order": 3,
+      "type": "simplification",
+      "description": "Expand and combine like terms",
+      "duration_minutes": 3
+    },
+    {
+      "order": 4,
+      "type": "solving",
+      "description": "Solve the resulting single-variable equation",
+      "duration_minutes": 3
+    },
+    {
+      "order": 5,
+      "type": "back_substitution",
+      "description": "Find the other variable using back-substitution",
+      "duration_minutes": 2
+    },
+    {
+      "order": 6,
+      "type": "verification",
+      "description": "Verify the solution in both original equations",
+      "duration_minutes": 2
+    }
+  ],
+  
+  "error_types": [
+    {
+      "id": "sign_error",
+      "name": "Sign Error",
+      "description": "Incorrect sign when moving terms",
+      "feedback": "When you move a term across the equals sign, change its sign"
+    },
+    {
+      "id": "arithmetic_error",
+      "name": "Arithmetic Error",
+      "description": "Incorrect calculation or simplification",
+      "feedback": "Check your algebraic simplification. Combine like terms carefully."
+    },
+    {
+      "id": "isolation_error",
+      "name": "Isolation Error",
+      "description": "Variable not properly isolated",
+      "feedback": "You isolated the wrong variable or rearranged incorrectly."
+    },
+    {
+      "id": "substitution_error",
+      "name": "Substitution Error",
+      "description": "Incorrect substitution of variables",
+      "feedback": "Your substitution is incorrect. Be sure to replace using the isolated expression."
+    },
+    {
+      "id": "skipped_step",
+      "name": "Skipped Step",
+      "description": "Missing crucial step in solution",
+      "feedback": "You skipped an important step. Make sure to follow all steps in order."
+    }
+  ],
+  
+  "learning_objectives": [
+    "Understand the substitution method",
+    "Isolate variables in linear equations",
+    "Perform correct substitutions",
+    "Simplify algebraic expressions",
+    "Solve single-variable equations",
+    "Verify solutions",
+    "Recognize and correct common errors"
+  ],
+  
+  "assessment": {
+    "total_steps": 6,
+    "min_accuracy_for_pass": 80,
+    "hints_allowed": "unlimited",
+    "skip_allowed": true,
+    "feedback_type": "immediate"
+  }
+}

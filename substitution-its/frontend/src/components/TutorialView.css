@@ -1,0 +1,161 @@
+.tutorial-view {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+  padding: 2rem;
+}
+
+.tutorial-main {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 1.2rem;
+}
+
+.tutorial-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 1.8rem;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.tutorial-header {
+  margin-bottom: 1.2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 0.9rem;
+}
+
+.step-badge {
+  display: inline-block;
+  background: rgba(77, 214, 255, 0.18);
+  color: #4dd6ff;
+  padding: 0.3rem 0.8rem;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border: 1px solid rgba(77, 214, 255, 0.35);
+}
+
+.tutorial-header h2 {
+  margin: 0.6rem 0 0.3rem;
+  color: #e7edf5;
+}
+
+.step-subtitle {
+  color: #9fb3c8;
+}
+
+.tutorial-content {
+  display: grid;
+  gap: 1rem;
+}
+
+.equations-flow {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.equation-step {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1rem;
+}
+
+.equation-box {
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.02);
+  margin-bottom: 0.6rem;
+}
+
+.equation-box .equation-label {
+  display: inline-block;
+  font-size: 0.85rem;
+  color: #9fb3c8;
+  margin-bottom: 0.35rem;
+}
+
+.equation-box .equation-text {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  color: #e7edf5;
+}
+
+.operation {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: #9fb3c8;
+  margin-bottom: 0.6rem;
+}
+
+.operation .arrow {
+  color: #4dd6ff;
+  font-weight: 700;
+}
+
+.key-point {
+  background: rgba(77, 214, 255, 0.08);
+  border: 1px solid rgba(77, 214, 255, 0.25);
+  border-radius: 12px;
+  padding: 1rem;
+  color: #e7edf5;
+}
+
+.tutorial-actions {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-top: 0.6rem;
+}
+
+.tutorial-actions .btn {
+  flex: 1;
+  min-width: 140px;
+}
+
+.tutorial-summary {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 1.4rem;
+  height: fit-content;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.tutorial-summary h3 {
+  margin-bottom: 0.8rem;
+  color: #e7edf5;
+}
+
+.summary-items {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #e7edf5;
+}
+
+.summary-item .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #4dd6ff;
+  box-shadow: 0 0 10px rgba(77, 214, 255, 0.6);
+}
+
+@media (max-width: 1024px) {
+  .tutorial-main {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,200 @@
+.problem-view {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+}
+
+.problem-view.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+  color: #4dd6ff;
+  font-weight: 600;
+}
+
+.problem-card {
+  padding: 1.8rem;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.problem-card h2 {
+  color: #4dd6ff;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+}
+
+.problem-instructions {
+  background: rgba(77, 214, 255, 0.08);
+  padding: 1rem;
+  border-left: 4px solid #4dd6ff;
+  border-radius: 10px;
+  color: #e7edf5;
+  margin-bottom: 1.6rem;
+  line-height: 1.5;
+}
+
+.equations-section {
+  margin-bottom: 1.6rem;
+}
+
+.equations-section h3 {
+  color: #e7edf5;
+  margin-bottom: 0.8rem;
+  font-size: 1.05rem;
+}
+
+.equations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.equation-item {
+  padding: 0.95rem 1.1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.equation-item:hover {
+  border-color: rgba(77, 214, 255, 0.35);
+  background: rgba(77, 214, 255, 0.08);
+}
+
+.equation-item.selected {
+  background: linear-gradient(130deg, rgba(77, 214, 255, 0.18), rgba(77, 214, 255, 0.08));
+  color: #e7edf5;
+  border-color: rgba(77, 214, 255, 0.55);
+  box-shadow: 0 10px 26px rgba(77, 214, 255, 0.18);
+}
+
+.equation-label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #9fb3c8;
+}
+
+.equation-item.selected .equation-label {
+  color: #e7edf5;
+}
+
+.equation-text {
+  font-size: 1.1rem;
+  font-weight: 700;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.selected-equation {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.03));
+  color: #e7edf5;
+  padding: 1.4rem;
+  border-radius: 12px;
+  margin-bottom: 1.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.selected-equation h4 {
+  margin-bottom: 0.4rem;
+  color: #9fb3c8;
+  font-size: 0.95rem;
+}
+
+.equation-display {
+  font-size: 1.6rem;
+  font-weight: 700;
+  font-family: 'JetBrains Mono', monospace;
+  text-align: center;
+  padding: 0.9rem;
+  background: rgba(77, 214, 255, 0.08);
+  border-radius: 10px;
+  letter-spacing: 0.05em;
+  border: 1px solid rgba(77, 214, 255, 0.2);
+}
+
+.problem-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.8rem;
+  margin-bottom: 1.6rem;
+}
+
+.info-item {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.info-label {
+  font-weight: 600;
+  color: #9fb3c8;
+  font-size: 0.88rem;
+  margin-bottom: 0.25rem;
+}
+
+.info-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #e7edf5;
+}
+
+.difficulty-badge {
+  background: rgba(246, 177, 122, 0.16);
+  color: #f6b17a;
+  padding: 0.25rem 0.8rem;
+  border-radius: 14px;
+  display: inline-block;
+  width: fit-content;
+  text-transform: capitalize;
+  border: 1px solid rgba(246, 177, 122, 0.3);
+}
+
+.tips-section {
+  background: rgba(90, 242, 159, 0.08);
+  border-left: 4px solid #5af29f;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.tips-section h4 {
+  color: #5af29f;
+  margin-bottom: 0.6rem;
+}
+
+.tips-list {
+  list-style: none;
+  color: #e7edf5;
+}
+
+.tips-list li {
+  padding: 0.35rem 0;
+  padding-left: 1.4rem;
+  position: relative;
+  line-height: 1.4;
+}
+
+.tips-list li:before {
+  content: "*";
+  position: absolute;
+  left: 0;
+  color: #5af29f;
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .problem-card {
+    padding: 1.5rem;
+  }
+}
